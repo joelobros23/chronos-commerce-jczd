@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Open+Sans:wght@300;400;600;700&family=Share+Tech+Mono&display=swap');
+
+:root {
+    /* Colors */
+    --color-primary: #1a1a2e; /* Deep cosmic blue / very dark */
+    --color-secondary: #e0b06b; /* Antique gold */
+    --color-accent: #9b59b6; /* Amethyst purple for futuristic/magical touch */
+    --color-background-light: #f5f5dc; /* Beige/parchment for an aged feel */
+    --color-background-dark: #121212; /* Near black */
+    --color-text-dark: #333333;
+    --color-text-light: #ecf0f1;
+
+    /* Fonts */
+    --font-heading: 'Cinzel Decorative', serif;
+    --font-body: 'Open Sans', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+/* Selection styling for brand consistency */
+::selection {
+    background-color: var(--color-accent);
+    color: var(--color-text-light);
+}
+
+/* Custom Animations */
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary);
+    }
+    50% {
+        box-shadow: 0 0 10px var(--color-secondary), 0 0 20px var(--color-accent);
+    }
+    100% {
+        box-shadow: 0 0 5px var(--color-secondary), 0 0 10px var(--color-secondary);
+    }
+}
+
+@keyframes rotate-time {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes background-pan {
+    from {
+        background-position: 0% 0%;
+    }
+    to {
+        background-position: -200% 0%; /* Pan twice the background size */
+    }
+}
+
+/* Utility classes to apply custom animations */
+.animate-fade-in-up {
+    animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.animate-pulse-glow {
+    animation: pulse-glow 2s infinite alternate;
+}
+
+.animate-rotate-time {
+    animation: rotate-time 20s linear infinite;
+}
+
+/* Custom background pattern for hero sections or deep-space elements */
+.bg-time-vortex {
+    background-image: linear-gradient(
+            45deg,
+            var(--color-primary) 25%,
+            transparent 25%
+        ),
+        linear-gradient(-45deg, var(--color-primary) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--color-primary) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--color-primary) 75%);
+    background-size: 40px 40px;
+    background-color: var(--color-background-dark);
+    animation: background-pan 60s linear infinite;
+    background-repeat: repeat;
+}
+
+/* Custom styling for a hypothetical "time dial" or interactive indicator */
+.time-dial-indicator {
+    position: relative;
+    display: inline-block;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 2px solid var(--color-secondary);
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.time-dial-indicator::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(0deg); /* Initial position */
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle, var(--color-accent) 40%, transparent 70%);
+    border-radius: 50%;
+    animation: rotate-time 5s linear infinite reverse; /* Quicker rotation for indicator */
+    transform-origin: center center;
+}
+
+/* Custom hover effect for specific interactive text links */
+.link-temporal-glow {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: var(--color-secondary);
+    transition: color 0.3s ease;
+}
+
+.link-temporal-glow::before {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-accent);
+    transition: width 0.3s ease;
+}
+
+.link-temporal-glow:hover {
+    color: var(--color-accent);
+}
+
+.link-temporal-glow:hover::before {
+    width: 100%;
+}
+
+/* Specific typography rules for headings, overriding default sans-serif */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text-dark); /* Default for light backgrounds */
+}
+
+/* Custom card style for unique "artifact" display */
+.card-chronos-style {
+    border: 2px solid var(--color-secondary);
+    box-shadow: 8px 8px 18px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-background-light); /* Or a specific light background */
+}
+
+.card-chronos-style::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(
+        circle at top left,
+        rgba(255, 255, 255, 0.08) 0%,
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+/* Custom scrollbar for webkit browsers to match theme */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-secondary);
+    border-radius: 6px;
+    border: 3px solid var(--color-background-dark);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+}
