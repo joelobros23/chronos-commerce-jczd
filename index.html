@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronos Commerce - Your Gateway to Time-Traveling Trade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gray-50">
+
+    <!-- Header and Navigation -->
+    <header class="bg-gradient-to-r from-purple-800 to-indigo-900 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-extrabold tracking-tight">Chronos Commerce</a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="index.html" class="hover:text-purple-300 transition duration-300 font-semibold">Home</a></li>
+                    <li><a href="products.html" class="hover:text-purple-300 transition duration-300 font-semibold">Products</a></li>
+                    <li><a href="sellers.html" class="hover:text-purple-300 transition duration-300 font-semibold">Sellers</a></li>
+                    <li><a href="#" class="bg-yellow-400 text-purple-900 px-4 py-2 rounded-full hover:bg-yellow-300 transition duration-300 font-semibold">Sign In / Register</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-cover bg-center h-[600px] flex items-center justify-center text-white" style="background-image: url('https://images.pexels.com/photos/7178854/pexels-photo-7178854.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6 animate-fade-in-up">Unearth Treasures Across the Ages</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in-up delay-200">Chronos Commerce: The premier marketplace for time-traveling entrepreneurs. Buy, sell, and trade unique goods from any era.</p>
+            <div class="space-x-4">
+                <a href="products.html" class="bg-yellow-400 text-purple-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-300 transition duration-300 transform hover:scale-105 animate-fade-in-up delay-400">Explore Items</a>
+                <a href="sellers.html" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-white hover:text-purple-900 transition duration-300 transform hover:scale-105 animate-fade-in-up delay-600">Become a Seller</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-10 text-purple-800">How Chronos Commerce Works</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-100 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/5213810/pexels-photo-5213810.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Discover Artifacts" class="w-full h-48 object-cover rounded-md mb-6">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-700">1. Discover Unique Goods</h3>
+                    <p class="text-gray-700">Browse an unparalleled collection of artifacts, gadgets, and curiosities from across the spacetime continuum.</p>
+                </div>
+                <div class="p-6 bg-gray-100 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/7059613/pexels-photo-7059613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Trade Safely" class="w-full h-48 object-cover rounded-md mb-6">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-700">2. Time-Warp Transactions</h3>
+                    <p class="text-gray-700">Our secure platform ensures safe and swift exchanges, no matter the temporal displacement.</p>
+                </div>
+                <div class="p-6 bg-gray-100 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/5287718/pexels-photo-5287718.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Expand Your Collection" class="w-full h-48 object-cover rounded-md mb-6">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-700">3. Expand Your Inventory</h3>
+                    <p class="text-gray-700">Whether you're a buyer or seller, unlock new possibilities and expand your collection or clientele.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories/Eras -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-10 text-purple-800">Popular Eras & Artifacts</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group relative rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/5029576/pexels-photo-5029576.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Victorian Era" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition-opacity duration-300 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">Victorian Era</h3>
+                    </div>
+                </div>
+                <div class="group relative rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/5868296/pexels-photo-5868296.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ancient Civilizations" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition-opacity duration-300 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">Ancient Worlds</h3>
+                    </div>
+                </div>
+                <div class="group relative rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/4090/time-train-station-clock-deadline.jpg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Industrial Revolution" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition-opacity duration-300 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">Industrial Age</h3>
+                    </div>
+                </div>
+                <div class="group relative rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.pexels.com/photos/5287718/pexels-photo-5287718.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Futuristic Tech" class="w-full h-64 object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition-opacity duration-300 flex items-center justify-center">
+                        <h3 class="text-white text-3xl font-bold">The Future</h3>
+                    </div>
+                </div>
+            </div>
+            <a href="products.html" class="mt-12 inline-block bg-purple-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-purple-700 transition duration-300 transform hover:scale-105">View All Products</a>
+        </div>
+    </section>
+
+    <!-- Call to Action for Sellers -->
+    <section class="py-20 bg-gradient-to-br from-indigo-900 to-purple-800 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Ready to Trade Through Time?</h2>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">Join a community of discerning time-traveling merchants. List your unique findings and connect with buyers from across history!</p>
+            <a href="sellers.html" class="bg-yellow-400 text-purple-900 font-bold py-4 px-10 rounded-full text-xl hover:bg-yellow-300 transition duration-300 transform hover:scale-105 shadow-lg">Start Selling Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-xl font-bold text-white mb-4">Chronos Commerce</h3>
+                <p class="text-gray-400">Your portal to an infinite marketplace, where every moment is an opportunity for trade.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-white mb-4">Quick Links</h3>
+                <ul>
+                    <li class="mb-2"><a href="index.html" class="hover:text-white transition duration-300">Home</a></li>
+                    <li class="mb-2"><a href="products.html" class="hover:text-white transition duration-300">Products</a></li>
+                    <li class="mb-2"><a href="sellers.html" class="hover:text-white transition duration-300">Sellers</a></li>
+                    <li class="mb-2"><a href="#" class="hover:text-white transition duration-300">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-white mb-4">Follow Us</h3>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.79c0-2.508 1.493-3.89 3.776-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.459 2.11C12.062 1.403 11.233 1 10.372 1H3.628c-.861 0-1.69.403-2.087 1.11L.062 12.18c-.41 1.48.27 3.033 1.706 3.996l7.854 5.236a2.012 2.012 0 001.976 0l7.854-5.236c1.436-.963 2.116-2.516 1.706-3.996L12.459 2.11zM11 12H7a1 1 0 00-1 1v4a1 1 0 001 1h4a1 1 0 001-1v-4a1 1 0 00-1-1zm6 0h-4a1 1 0 00-1 1v4a1 1 0 001 1h4a1 1 0 001-1v-4a1 1 0 00-1-1z" clip-rule="evenodd" /></svg></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-gray-500 text-sm mt-8">
+            &copy; <span id="current-year"></span> Chronos Commerce. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
